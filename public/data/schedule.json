@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:06:57.036Z",
+  "generatedAt": "2026-11-30T00:44:06.650Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "B6cGjVc4OU8",
       "videoId": "B6cGjVc4OU8",
@@ -1705,9 +1731,9 @@
       "channelId": "UC1GH6W6CzBUCR_3oHegiBGw",
       "channelName": "美古途 -MIKOTO- / 罪十罰 from 少女革命計画",
       "startAt": "2026-11-29T22:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-11-30T00:03:23.000Z",
       "url": "https://www.youtube.com/watch?v=7uwBZ5JIghU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7uwBZ5JIghU/maxresdefault.jpg?v=6b0b9de3",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7uwBZ5JIghU/maxresdefault.jpg",
       "group": "girls_revolution_project",
       "groupIds": [
         "girls_revolution_project"
@@ -1717,11 +1743,11 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "live",
+      "status": "ended",
       "scheduledStartTime": "2026-11-29T22:00:00.000Z",
       "actualStartTime": "2026-11-29T21:57:39.000Z",
-      "actualEndTime": null,
-      "publishedAt": "2026-11-29T03:37:04.000Z",
+      "actualEndTime": "2026-11-30T00:03:23.000Z",
+      "publishedAt": "2026-11-30T00:11:30.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T08:42:53.285Z",
+  "generatedAt": "2026-12-02T02:43:29.504Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -27,63 +27,6 @@
       "source": "manual",
       "startAtSource": "manual-scheduledStartTime",
       "isManual": true
-    },
-    {
-      "id": "4tGMqNQHTIk",
-      "videoId": "4tGMqNQHTIk",
-      "title": "【Detroit: Become Human】へっぽこにはならない #夕凪機生放送",
-      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
-      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
-      "startAt": "2026-10-31T05:00:00.000Z",
-      "endAt": "2026-10-31T09:14:46.000Z",
-      "url": "https://www.youtube.com/watch?v=4tGMqNQHTIk",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4tGMqNQHTIk/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "tsumitobatsu",
-      "status": "ended",
-      "scheduledStartTime": "2026-10-31T05:00:00.000Z",
-      "actualStartTime": "2026-10-31T04:57:53.000Z",
-      "actualEndTime": "2026-10-31T09:14:46.000Z",
-      "publishedAt": "2026-10-31T10:44:49.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "iejQ2Y7HHjw",
-      "videoId": "iejQ2Y7HHjw",
-      "title": "【 コラボ雑談 】Halloween triple party🎃🦇- ヰ世界情緒 / 御莉姫 /美古途",
-      "channelId": "UC3VN9h8fokwB2XURWHNcdWw",
-      "channelName": "ヰ世界情緒 -ヰ世界電子通信部-",
-      "startAt": "2026-10-31T11:00:00.000Z",
-      "endAt": "2026-10-31T12:38:48.000Z",
-      "url": "https://www.youtube.com/watch?v=iejQ2Y7HHjw",
-      "thumbnailUrl": "https://i.ytimg.com/vi/iejQ2Y7HHjw/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-10-31T11:00:00.000Z",
-      "actualStartTime": "2026-10-31T10:56:25.000Z",
-      "actualEndTime": "2026-10-31T12:38:48.000Z",
-      "publishedAt": "2026-10-31T13:25:35.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
     },
     {
       "id": "vHgdOCAM4w8",
@@ -1800,11 +1743,39 @@
         "membership"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-01T11:00:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-11-26T13:16:38.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "1Kq4QW0mJ1g",
+      "videoId": "1Kq4QW0mJ1g",
+      "title": "【Content Warning】我、記者なり with 燈明寺かぐらちゃん #夕凪機生放送",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-02T12:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=1Kq4QW0mJ1g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1Kq4QW0mJ1g/maxresdefault.jpg?v=6b0e777f",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-02T12:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-01T07:30:04.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

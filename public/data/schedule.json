@@ -1,34 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:46:37.705Z",
+  "generatedAt": "2026-12-02T15:17:16.688Z",
   "items": [
     {
-      "id": "rHlJi-BZCdQ",
-      "videoId": "rHlJi-BZCdQ",
-      "title": "【 究極の2択 】ガチで悩みながら、ガチで答えます。【 神椿 】",
-      "channelId": "UCO6mA1hC3Gv9jEoCTITjAQw",
-      "channelName": "琶舞 -ʙᴇᴍᴀ-",
-      "startAt": "2026-11-01T11:30:00.000Z",
-      "endAt": "2026-11-01T13:11:34.000Z",
-      "url": "https://www.youtube.com/watch?v=rHlJi-BZCdQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/rHlJi-BZCdQ/maxresdefault.jpg",
-      "group": "sinsekai_record",
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
       "groupIds": [
-        "sinsekai_record"
+        "vwp"
       ],
-      "primaryGroupId": "sinsekai_record",
       "tags": [
         "main"
       ],
-      "category": "",
       "status": "ended",
-      "scheduledStartTime": "2026-11-01T11:30:00.000Z",
-      "actualStartTime": "2026-11-01T11:29:18.000Z",
-      "actualEndTime": "2026-11-01T13:11:34.000Z",
-      "publishedAt": "2026-11-01T15:37:16.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
     },
     {
       "id": "DNlJhPmKLx4",
@@ -1676,9 +1674,9 @@
       "channelId": "UC3VN9h8fokwB2XURWHNcdWw",
       "channelName": "ヰ世界情緒 -ヰ世界電子通信部-",
       "startAt": "2026-12-01T11:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-01T12:08:18.000Z",
       "url": "https://www.youtube.com/watch?v=1DeuDNEBv3U",
-      "thumbnailUrl": "https://i.ytimg.com/vi/1DeuDNEBv3U/maxresdefault.jpg?v=6b0a9fdb",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1DeuDNEBv3U/maxresdefault.jpg",
       "group": "vwp",
       "groupIds": [
         "vwp"
@@ -1691,9 +1689,9 @@
       "category": "",
       "status": "ended",
       "scheduledStartTime": "2026-12-01T11:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-11-26T13:16:38.000Z",
+      "actualStartTime": "2026-12-01T10:55:08.000Z",
+      "actualEndTime": "2026-12-01T12:08:18.000Z",
+      "publishedAt": "2026-12-01T12:12:46.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1717,11 +1715,39 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-02T12:30:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-01T07:30:04.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "6bfp-dAkyvc",
+      "videoId": "6bfp-dAkyvc",
+      "title": "【Content Warning】我、記者なり with 燈明寺かぐらちゃん #夕凪機生放送",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-02T12:30:00.000Z",
+      "endAt": "2026-12-02T14:12:50.000Z",
+      "url": "https://www.youtube.com/watch?v=6bfp-dAkyvc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6bfp-dAkyvc/maxresdefault.jpg",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-02T12:30:00.000Z",
+      "actualStartTime": "2026-12-02T12:30:01.000Z",
+      "actualEndTime": "2026-12-02T14:12:50.000Z",
+      "publishedAt": "2026-12-02T14:43:16.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

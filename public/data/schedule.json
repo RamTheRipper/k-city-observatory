@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T19:57:48.652Z",
+  "generatedAt": "2026-12-04T07:59:08.301Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -27,34 +27,6 @@
       "source": "manual",
       "startAtSource": "manual-scheduledStartTime",
       "isManual": true
-    },
-    {
-      "id": "bQjtk2pr_sc",
-      "videoId": "bQjtk2pr_sc",
-      "title": "【朝雑】さ、寒すぎる！！！！【神椿】",
-      "channelId": "UCO6mA1hC3Gv9jEoCTITjAQw",
-      "channelName": "琶舞 -ʙᴇᴍᴀ-",
-      "startAt": "2026-11-02T21:30:00.000Z",
-      "endAt": "2026-11-02T23:03:29.000Z",
-      "url": "https://www.youtube.com/watch?v=bQjtk2pr_sc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/bQjtk2pr_sc/maxresdefault.jpg",
-      "group": "sinsekai_record",
-      "groupIds": [
-        "sinsekai_record"
-      ],
-      "primaryGroupId": "sinsekai_record",
-      "tags": [
-        "main"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-02T21:30:00.000Z",
-      "actualStartTime": "2026-11-02T21:29:12.000Z",
-      "actualEndTime": "2026-11-02T23:03:29.000Z",
-      "publishedAt": "2026-11-02T23:14:34.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
     },
     {
       "id": "01wL5Ah4CHk",
@@ -1805,6 +1777,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-09T08:52:56.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "Rgi1wUWhj6g",
+      "videoId": "Rgi1wUWhj6g",
+      "title": "【生誕祭💐】はっぴーばーすでー夕凪機!! #夕凪機生誕祭2026",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-17T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=Rgi1wUWhj6g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Rgi1wUWhj6g/maxresdefault.jpg?v=6b0f79ac",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-17T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-02T01:51:38.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,35 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T08:44:11.285Z",
+  "generatedAt": "2026-12-04T17:52:02.396Z",
   "items": [
-    {
-      "id": "01wL5Ah4CHk",
-      "videoId": "01wL5Ah4CHk",
-      "title": "🕯 ゲーム実況┊-狂い咲き- ┊絶対ビビらない姫ホラゲ  #御莉姫生放送",
-      "channelId": "UCPzB4ROWho13wC9ngTCz1hA",
-      "channelName": "御莉姫 -ORIHIME- / 心世紀 from 少女革命計画",
-      "startAt": "2026-11-03T11:00:00.000Z",
-      "endAt": "2026-11-03T12:53:14.000Z",
-      "url": "https://www.youtube.com/watch?v=01wL5Ah4CHk",
-      "thumbnailUrl": "https://i.ytimg.com/vi/01wL5Ah4CHk/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "shinseiki",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-03T11:00:00.000Z",
-      "actualStartTime": "2026-11-03T10:57:49.000Z",
-      "actualEndTime": "2026-11-03T12:53:14.000Z",
-      "publishedAt": "2026-11-03T15:42:31.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
     {
       "id": "Pl1vpedod4c",
       "videoId": "Pl1vpedod4c",

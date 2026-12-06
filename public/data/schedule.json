@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:15:18.712Z",
+  "generatedAt": "2026-12-06T00:31:46.978Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "DCL6I5TtIys",
       "videoId": "DCL6I5TtIys",
@@ -1594,7 +1620,7 @@
       "startAt": "2026-12-05T05:00:00.000Z",
       "endAt": "2026-12-05T08:11:12.000Z",
       "url": "https://www.youtube.com/watch?v=uobUKmzGOzQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/uobUKmzGOzQ/maxresdefault.jpg?v=6b128a8c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uobUKmzGOzQ/maxresdefault.jpg",
       "group": "girls_revolution_project",
       "groupIds": [
         "girls_revolution_project"
@@ -1608,7 +1634,7 @@
       "scheduledStartTime": "2026-12-05T05:00:00.000Z",
       "actualStartTime": "2026-12-05T04:57:49.000Z",
       "actualEndTime": "2026-12-05T08:11:12.000Z",
-      "publishedAt": "2026-12-04T09:40:25.000Z",
+      "publishedAt": "2026-12-05T14:15:38.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

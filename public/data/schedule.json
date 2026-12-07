@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:36:27.267Z",
+  "generatedAt": "2026-12-07T08:21:26.576Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1748,6 +1748,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-06T06:19:29.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "E7b9PZa0EJI",
+      "videoId": "E7b9PZa0EJI",
+      "title": "【おにぎり屋さん Part2】こんばんは🫧Soodaです🍙【Sooda / #そーだろぐ 】",
+      "channelId": "UCRYh9eOSnwcT6aftSf8hYUw",
+      "channelName": "Sooda",
+      "startAt": "2026-12-08T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=E7b9PZa0EJI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/E7b9PZa0EJI/maxresdefault.jpg?v=6b164b90",
+      "group": "kuusou",
+      "groupIds": [
+        "kuusou"
+      ],
+      "primaryGroupId": "kuusou",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-08T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-07T06:00:45.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

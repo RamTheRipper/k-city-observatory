@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:36:20.169Z",
+  "generatedAt": "2026-12-08T21:17:18.795Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
     {
       "id": "0ueX0qTPH1Y",
       "videoId": "0ueX0qTPH1Y",
@@ -1804,35 +1778,6 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-07T13:30:48.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "_cMS4_S6SEs",
-      "videoId": "_cMS4_S6SEs",
-      "title": "FREE CHAT",
-      "channelId": "UC3VN9h8fokwB2XURWHNcdWw",
-      "channelName": "ヰ世界情緒 -ヰ世界電子通信部-",
-      "startAt": "2026-12-08T15:00:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=_cMS4_S6SEs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/_cMS4_S6SEs/maxresdefault.jpg?v=6279f2b2",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-08T15:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2022-05-10T05:05:52.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:02:49.003Z",
+  "generatedAt": "2026-12-08T02:07:47.694Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "0ueX0qTPH1Y",
       "videoId": "0ueX0qTPH1Y",
@@ -1699,6 +1725,34 @@
       "isManual": false
     },
     {
+      "id": "GC2cZPZ7ffI",
+      "videoId": "GC2cZPZ7ffI",
+      "title": "【 朝雑 】太陽さん、おはようございます。【神椿】",
+      "channelId": "UCO6mA1hC3Gv9jEoCTITjAQw",
+      "channelName": "琶舞 -ʙᴇᴍᴀ-",
+      "startAt": "2026-12-07T21:30:00.000Z",
+      "endAt": "2026-12-07T23:30:55.000Z",
+      "url": "https://www.youtube.com/watch?v=GC2cZPZ7ffI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GC2cZPZ7ffI/maxresdefault.jpg",
+      "group": "sinsekai_record",
+      "groupIds": [
+        "sinsekai_record"
+      ],
+      "primaryGroupId": "sinsekai_record",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-07T21:30:00.000Z",
+      "actualStartTime": "2026-12-07T21:41:42.000Z",
+      "actualEndTime": "2026-12-07T23:30:55.000Z",
+      "publishedAt": "2026-12-07T23:34:33.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "E7b9PZa0EJI",
       "videoId": "E7b9PZa0EJI",
       "title": "【おにぎり屋さん Part2】こんばんは🫧Soodaです🍙【Sooda / #そーだろぐ 】",
@@ -1722,6 +1776,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-07T06:00:45.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "rqfLDkjHF14",
+      "videoId": "rqfLDkjHF14",
+      "title": "【Coffee Talk Tokyo】#5 最近美味しい抹茶買ったよ🍵 #氷夏至生放送",
+      "channelId": "UCTZyqEU7dSXbc4b-NBolgMg",
+      "channelName": "氷夏至 -HINAGESHI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-08T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=rqfLDkjHF14",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rqfLDkjHF14/maxresdefault.jpg?v=6b16b50b",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-08T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-07T13:30:48.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T06:15:42.696Z",
+  "generatedAt": "2026-12-08T18:36:20.169Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1771,7 +1771,7 @@
         "main"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-08T11:00:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
@@ -1799,7 +1799,7 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-08T11:00:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
@@ -1828,7 +1828,7 @@
         "membership"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-08T15:00:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,

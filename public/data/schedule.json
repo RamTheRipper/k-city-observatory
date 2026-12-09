@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T03:55:23.313Z",
+  "generatedAt": "2026-12-09T11:32:09.566Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1827,11 +1827,39 @@
         "main"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "live",
       "scheduledStartTime": "2026-12-09T10:00:00.000Z",
-      "actualStartTime": null,
+      "actualStartTime": "2026-12-09T09:55:10.000Z",
       "actualEndTime": null,
       "publishedAt": "2026-11-18T04:20:01.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "ZBS24ROg5lI",
+      "videoId": "ZBS24ROg5lI",
+      "title": "【レイトン教授と蒸気の新世界】Let's ナゾ解き！ ※ネタバレあり #夕凪機生放送",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-10T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=ZBS24ROg5lI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZBS24ROg5lI/maxresdefault.jpg?v=6b193372",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-10T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-09T10:54:39.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1947,6 +1975,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-10T04:04:57.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "_o8CBcPuJ5g",
+      "videoId": "_o8CBcPuJ5g",
+      "title": "ヰ世界情緒 Acoustic Live「Asterism」",
+      "channelId": "UCah4_WVjmr8XA7i5aigwV-Q",
+      "channelName": "ヰ世界情緒 -Isekaijoucho-",
+      "startAt": "2027-01-10T09:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=_o8CBcPuJ5g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_o8CBcPuJ5g/maxresdefault.jpg?v=6b12cb80",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2027-01-10T09:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-04T14:17:33.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -2144,6 +2200,35 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-27T07:49:19.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "_cMS4_S6SEs",
+      "videoId": "_cMS4_S6SEs",
+      "title": "FREE CHAT",
+      "channelId": "UC3VN9h8fokwB2XURWHNcdWw",
+      "channelName": "ヰ世界情緒 -ヰ世界電子通信部-",
+      "startAt": "2027-12-08T15:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=_cMS4_S6SEs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_cMS4_S6SEs/maxresdefault.jpg?v=6279f2b2",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2027-12-08T15:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2022-05-10T05:05:52.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

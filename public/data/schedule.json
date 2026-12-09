@@ -1,61 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:32:09.566Z",
+  "generatedAt": "2026-12-09T16:20:57.595Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
-    {
-      "id": "0ueX0qTPH1Y",
-      "videoId": "0ueX0qTPH1Y",
-      "title": "【🎐生誕祭🎐】ご使用の端末に佳鏡院から招待状が届きましたっ🪐  #佳鏡院生誕祭2026",
-      "channelId": "UC0w13AZfaxfatdHdF-bhN3Q",
-      "channelName": "佳鏡院 -KAKYOIN- / 心世紀 from 少女革命計画",
-      "startAt": "2026-11-08T11:00:00.000Z",
-      "endAt": "2026-11-08T13:42:43.000Z",
-      "url": "https://www.youtube.com/watch?v=0ueX0qTPH1Y",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0ueX0qTPH1Y/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "shinseiki",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-08T11:00:00.000Z",
-      "actualStartTime": "2026-11-08T10:57:20.000Z",
-      "actualEndTime": "2026-11-08T13:42:43.000Z",
-      "publishedAt": "2026-11-08T13:50:06.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
     {
       "id": "sTasA0dVQao",
       "videoId": "sTasA0dVQao",
@@ -1815,9 +1761,9 @@
       "channelId": "UCah4_WVjmr8XA7i5aigwV-Q",
       "channelName": "ヰ世界情緒 -Isekaijoucho-",
       "startAt": "2026-12-09T10:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-09T12:21:02.000Z",
       "url": "https://www.youtube.com/watch?v=t0Vnk1IFiGE",
-      "thumbnailUrl": "https://i.ytimg.com/vi/t0Vnk1IFiGE/maxresdefault.jpg?v=6afd2773",
+      "thumbnailUrl": "https://i.ytimg.com/vi/t0Vnk1IFiGE/maxresdefault.jpg",
       "group": "vwp",
       "groupIds": [
         "vwp"
@@ -1827,11 +1773,11 @@
         "main"
       ],
       "category": "",
-      "status": "live",
+      "status": "ended",
       "scheduledStartTime": "2026-12-09T10:00:00.000Z",
       "actualStartTime": "2026-12-09T09:55:10.000Z",
-      "actualEndTime": null,
-      "publishedAt": "2026-11-18T04:20:01.000Z",
+      "actualEndTime": "2026-12-09T12:21:02.000Z",
+      "publishedAt": "2026-12-09T12:26:07.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,62 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T09:22:29.687Z",
+  "generatedAt": "2026-12-10T22:54:01.540Z",
   "items": [
     {
-      "id": "2GIQK7HhlMQ",
-      "videoId": "2GIQK7HhlMQ",
-      "title": "【雑談】11月だしお菓子食べながら雑談しようや…🍪✨【明透/神椿】",
-      "channelId": "UCBLGjbYv6-xxju1i44RjnnA",
-      "channelName": "明透 -ᴀsᴜ-",
-      "startAt": "2026-11-09T11:00:00.000Z",
-      "endAt": "2026-11-09T11:43:54.000Z",
-      "url": "https://www.youtube.com/watch?v=2GIQK7HhlMQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/2GIQK7HhlMQ/maxresdefault.jpg",
-      "group": "sinsekai_record",
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
       "groupIds": [
-        "sinsekai_record"
+        "vwp"
       ],
-      "primaryGroupId": "sinsekai_record",
       "tags": [
         "main"
       ],
-      "category": "",
       "status": "ended",
-      "scheduledStartTime": "2026-11-09T11:00:00.000Z",
-      "actualStartTime": "2026-11-09T10:59:09.000Z",
-      "actualEndTime": "2026-11-09T11:43:54.000Z",
-      "publishedAt": "2026-11-09T12:02:33.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "VLdbcbHjHYM",
-      "videoId": "VLdbcbHjHYM",
-      "title": "【🎐生誕祭歌枠🎐】後夜祭！歌います！！  #佳鏡院生誕祭2026",
-      "channelId": "UC0w13AZfaxfatdHdF-bhN3Q",
-      "channelName": "佳鏡院 -KAKYOIN- / 心世紀 from 少女革命計画",
-      "startAt": "2026-11-09T12:00:00.000Z",
-      "endAt": "2026-11-09T14:04:56.000Z",
-      "url": "https://www.youtube.com/watch?v=VLdbcbHjHYM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/VLdbcbHjHYM/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "shinseiki",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-09T12:00:00.000Z",
-      "actualStartTime": "2026-11-09T11:56:10.000Z",
-      "actualEndTime": "2026-11-09T14:04:56.000Z",
-      "publishedAt": "2026-11-09T14:13:18.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
     },
     {
       "id": "DrnopojaE8k",
@@ -1773,11 +1743,39 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-10T11:00:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-09T10:54:39.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "fisguPiWSAs",
+      "videoId": "fisguPiWSAs",
+      "title": "【冒頭無料配信】理芽 4th ONE-MAN LIVE「NEUROMANCE Ⅳ」",
+      "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
+      "channelName": "理芽 -RIM-",
+      "startAt": "2026-12-11T09:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=fisguPiWSAs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fisguPiWSAs/maxresdefault.jpg",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-11T09:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-11-18T03:34:54.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

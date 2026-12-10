@@ -1,34 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T16:20:57.595Z",
+  "generatedAt": "2026-12-10T03:10:54.264Z",
   "items": [
     {
-      "id": "sTasA0dVQao",
-      "videoId": "sTasA0dVQao",
-      "title": "【朝活】ひなたを探してあるいてる🍥 #みこもに",
-      "channelId": "UC1GH6W6CzBUCR_3oHegiBGw",
-      "channelName": "美古途 -MIKOTO- / 罪十罰 from 少女革命計画",
-      "startAt": "2026-11-08T22:00:00.000Z",
-      "endAt": "2026-11-09T00:43:28.000Z",
-      "url": "https://www.youtube.com/watch?v=sTasA0dVQao",
-      "thumbnailUrl": "https://i.ytimg.com/vi/sTasA0dVQao/maxresdefault.jpg",
-      "group": "girls_revolution_project",
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
       "groupIds": [
-        "girls_revolution_project"
+        "vwp"
       ],
-      "primaryGroupId": "girls_revolution_project",
       "tags": [
         "main"
       ],
-      "category": "tsumitobatsu",
       "status": "ended",
-      "scheduledStartTime": "2026-11-08T22:00:00.000Z",
-      "actualStartTime": "2026-11-08T22:01:05.000Z",
-      "actualEndTime": "2026-11-09T00:43:28.000Z",
-      "publishedAt": "2026-11-09T00:49:30.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
     },
     {
       "id": "2GIQK7HhlMQ",
@@ -1811,6 +1809,34 @@
       "isManual": false
     },
     {
+      "id": "CeKn4Lv8grw",
+      "videoId": "CeKn4Lv8grw",
+      "title": "【冒頭無料】春猿火 4th ONE-MAN LIVE 「UNITY - Ourt Resonance -」【#春猿火UNITY /神椿】",
+      "channelId": "UCE7gtjLeZKNXLp5YURzYYeg",
+      "channelName": "春猿火 -HARUSARUHI-",
+      "startAt": "2026-12-12T08:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=CeKn4Lv8grw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CeKn4Lv8grw/maxresdefault.jpg?v=6b176e9b",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-12T08:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-08T02:42:32.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "K3qP4CuVyLc",
       "videoId": "K3qP4CuVyLc",
       "title": "FREE CHAT",
@@ -1835,6 +1861,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-09T08:52:56.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "VHDjMSWBJAA",
+      "videoId": "VHDjMSWBJAA",
+      "title": "【冒頭無料配信】幸祜 4th ONE-MAN LIVE「PATHFINDER」【#幸祜PATHFINDER / 神椿】",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "startAt": "2026-12-13T08:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=VHDjMSWBJAA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VHDjMSWBJAA/maxresdefault.jpg?v=6b16684b",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-13T08:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-07T07:07:46.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:25:04.372Z",
+  "generatedAt": "2026-12-11T15:13:42.962Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -27,34 +27,6 @@
       "source": "manual",
       "startAtSource": "manual-scheduledStartTime",
       "isManual": true
-    },
-    {
-      "id": "DrnopojaE8k",
-      "videoId": "DrnopojaE8k",
-      "title": "【完全版：つみみじかん〜狂オシイホド愛シテル〜】ついに、きたよっ🫧 #硝子宮生放送",
-      "channelId": "UCzArdRlyB498Ksl8BIiD6ZA",
-      "channelName": "硝子宮 -GARASUMIYA- / 心世紀 from 少女革命計画",
-      "startAt": "2026-11-10T11:00:00.000Z",
-      "endAt": "2026-11-10T14:23:45.000Z",
-      "url": "https://www.youtube.com/watch?v=DrnopojaE8k",
-      "thumbnailUrl": "https://i.ytimg.com/vi/DrnopojaE8k/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "shinseiki",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-10T11:00:00.000Z",
-      "actualStartTime": "2026-11-10T10:57:43.000Z",
-      "actualEndTime": "2026-11-10T14:23:45.000Z",
-      "publishedAt": "2026-11-10T16:19:39.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
     },
     {
       "id": "Tu55ujBIeQM",
@@ -1771,7 +1743,7 @@
         "main"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-11T09:30:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,

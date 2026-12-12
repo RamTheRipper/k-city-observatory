@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:39:42.979Z",
+  "generatedAt": "2026-12-12T09:54:48.910Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1748,6 +1748,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-11-18T03:34:54.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "ruTs1NV_GC4",
+      "videoId": "ruTs1NV_GC4",
+      "title": "【冒頭無料配信】理芽 4th ONE-MAN LIVE「NEUROMANCE Ⅳ」",
+      "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
+      "channelName": "理芽 -RIM-",
+      "startAt": "2026-12-11T09:50:00.000Z",
+      "endAt": "2026-12-11T10:26:47.000Z",
+      "url": "https://www.youtube.com/watch?v=ruTs1NV_GC4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ruTs1NV_GC4/maxresdefault.jpg",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-11T09:50:00.000Z",
+      "actualStartTime": "2026-12-11T09:51:30.000Z",
+      "actualEndTime": "2026-12-11T10:26:47.000Z",
+      "publishedAt": "2026-12-11T10:29:27.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

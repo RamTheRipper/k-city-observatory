@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T07:43:37.244Z",
+  "generatedAt": "2026-12-13T09:02:17.629Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
     {
       "id": "WBfQOwre--s",
       "videoId": "WBfQOwre--s",
@@ -1694,42 +1668,13 @@
       "isManual": false
     },
     {
-      "id": "K3qP4CuVyLc",
-      "videoId": "K3qP4CuVyLc",
-      "title": "FREE CHAT",
-      "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
-      "channelName": "幸祜 -幸福拡張部電脳科-",
-      "startAt": "2026-12-13T07:30:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=K3qP4CuVyLc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/K3qP4CuVyLc/maxresdefault.jpg?v=6a645dde",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-13T07:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2022-05-09T08:52:56.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
       "id": "VHDjMSWBJAA",
       "videoId": "VHDjMSWBJAA",
       "title": "【冒頭無料配信】幸祜 4th ONE-MAN LIVE「PATHFINDER」【#幸祜PATHFINDER / 神椿】",
       "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
       "channelName": "幸祜 -KOKO-",
       "startAt": "2026-12-13T08:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-13T08:58:13.000Z",
       "url": "https://www.youtube.com/watch?v=VHDjMSWBJAA",
       "thumbnailUrl": "https://i.ytimg.com/vi/VHDjMSWBJAA/maxresdefault.jpg?v=6b16684b",
       "group": "vwp",
@@ -1741,10 +1686,10 @@
         "main"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-13T08:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
+      "actualStartTime": "2026-12-13T08:00:13.000Z",
+      "actualEndTime": "2026-12-13T08:58:13.000Z",
       "publishedAt": "2026-12-07T07:07:46.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",

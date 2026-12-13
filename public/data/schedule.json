@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:32:13.723Z",
+  "generatedAt": "2026-12-13T07:43:37.244Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1666,6 +1666,34 @@
       "isManual": false
     },
     {
+      "id": "ChYD4WGsB58",
+      "videoId": "ChYD4WGsB58",
+      "title": "幸祜 4th ONE-MAN LIVE「PATHFINDER」本番直前！！PLAYERシリーズ一気見ダイジェスト",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "startAt": "2026-12-13T06:15:00.000Z",
+      "endAt": "2026-12-13T07:32:03.000Z",
+      "url": "https://www.youtube.com/watch?v=ChYD4WGsB58",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ChYD4WGsB58/maxresdefault.jpg",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-13T06:15:00.000Z",
+      "actualStartTime": "2026-12-13T06:15:08.000Z",
+      "actualEndTime": "2026-12-13T07:32:03.000Z",
+      "publishedAt": "2026-12-13T06:15:08.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "K3qP4CuVyLc",
       "videoId": "K3qP4CuVyLc",
       "title": "FREE CHAT",
@@ -1685,7 +1713,7 @@
         "membership"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-13T07:30:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,

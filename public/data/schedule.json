@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:45:20.838Z",
+  "generatedAt": "2026-12-14T05:32:47.476Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
     {
       "id": "ZKp5J0H1usk",
       "videoId": "ZKp5J0H1usk",
@@ -1637,35 +1611,6 @@
       "isManual": false
     },
     {
-      "id": "K3qP4CuVyLc",
-      "videoId": "K3qP4CuVyLc",
-      "title": "FREE CHAT",
-      "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
-      "channelName": "幸祜 -幸福拡張部電脳科-",
-      "startAt": "2026-12-13T07:30:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=K3qP4CuVyLc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/K3qP4CuVyLc/maxresdefault.jpg?v=6a645dde",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-13T07:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2022-05-09T08:52:56.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
       "id": "VHDjMSWBJAA",
       "videoId": "VHDjMSWBJAA",
       "title": "【冒頭無料配信】幸祜 4th ONE-MAN LIVE「PATHFINDER」【#幸祜PATHFINDER / 神椿】",
@@ -1700,9 +1645,9 @@
       "channelId": "UC1GH6W6CzBUCR_3oHegiBGw",
       "channelName": "美古途 -MIKOTO- / 罪十罰 from 少女革命計画",
       "startAt": "2026-12-13T22:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-13T23:59:28.000Z",
       "url": "https://www.youtube.com/watch?v=xuV2wdhUZ-c",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xuV2wdhUZ-c/maxresdefault.jpg?v=6b1ea0a9",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xuV2wdhUZ-c/maxresdefault.jpg",
       "group": "girls_revolution_project",
       "groupIds": [
         "girls_revolution_project"
@@ -1712,11 +1657,11 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-13T22:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-12-13T13:41:59.000Z",
+      "actualStartTime": "2026-12-13T21:58:18.000Z",
+      "actualEndTime": "2026-12-13T23:59:28.000Z",
+      "publishedAt": "2026-12-14T00:16:54.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

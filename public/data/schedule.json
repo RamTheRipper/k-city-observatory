@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T08:15:07.918Z",
+  "generatedAt": "2026-12-14T14:16:31.028Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -27,35 +27,6 @@
       "source": "manual",
       "startAtSource": "manual-scheduledStartTime",
       "isManual": true
-    },
-    {
-      "id": "ZKp5J0H1usk",
-      "videoId": "ZKp5J0H1usk",
-      "title": "【情報全てお話します(できるだけ)】ライブ詳細／MAISONKOKOについて　幸祜サブch配信「幸福拡張部電脳科 vol.72」",
-      "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
-      "channelName": "幸祜 -幸福拡張部電脳科-",
-      "startAt": "2026-11-13T12:00:00.000Z",
-      "endAt": "2026-11-13T13:47:38.000Z",
-      "url": "https://www.youtube.com/watch?v=ZKp5J0H1usk",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ZKp5J0H1usk/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-13T12:00:00.000Z",
-      "actualStartTime": "2026-11-13T12:01:39.000Z",
-      "actualEndTime": "2026-11-13T13:47:38.000Z",
-      "publishedAt": "2026-11-13T17:29:42.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
     },
     {
       "id": "cxqnW0c082s",
@@ -1637,6 +1608,35 @@
       "isManual": false
     },
     {
+      "id": "K3qP4CuVyLc",
+      "videoId": "K3qP4CuVyLc",
+      "title": "FREE CHAT",
+      "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
+      "channelName": "幸祜 -幸福拡張部電脳科-",
+      "startAt": "2026-12-13T07:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=K3qP4CuVyLc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/K3qP4CuVyLc/maxresdefault.jpg?v=6a645dde",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-13T07:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2022-05-09T08:52:56.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "VHDjMSWBJAA",
       "videoId": "VHDjMSWBJAA",
       "title": "【冒頭無料配信】幸祜 4th ONE-MAN LIVE「PATHFINDER」【#幸祜PATHFINDER / 神椿】",
@@ -1711,9 +1711,9 @@
         "main"
       ],
       "category": "shinseiki",
-      "status": "upcoming",
+      "status": "live",
       "scheduledStartTime": "2026-12-14T11:00:00.000Z",
-      "actualStartTime": null,
+      "actualStartTime": "2026-12-14T10:57:44.000Z",
       "actualEndTime": null,
       "publishedAt": "2026-12-13T15:21:26.000Z",
       "source": "youtube-details",
@@ -1744,6 +1744,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-02T01:51:38.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "kh2R3ALoulM",
+      "videoId": "kh2R3ALoulM",
+      "title": "【マロ切り】 今年最後、全ての未練マロを切っていく。【明透/神椿】",
+      "channelId": "UCBLGjbYv6-xxju1i44RjnnA",
+      "channelName": "明透 -ᴀsᴜ-",
+      "startAt": "2026-12-17T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=kh2R3ALoulM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kh2R3ALoulM/maxresdefault.jpg?v=6b1fca6a",
+      "group": "sinsekai_record",
+      "groupIds": [
+        "sinsekai_record"
+      ],
+      "primaryGroupId": "sinsekai_record",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-17T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-14T10:52:24.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

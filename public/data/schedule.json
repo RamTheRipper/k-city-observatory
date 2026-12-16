@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:24:44.673Z",
+  "generatedAt": "2026-12-16T21:08:11.317Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "6ZtbmJEkm8E",
       "videoId": "6ZtbmJEkm8E",
@@ -1528,6 +1554,34 @@
       "isManual": false
     },
     {
+      "id": "-jkH6WLA00I",
+      "videoId": "-jkH6WLA00I",
+      "title": "【べまもぐ】今年最後のべまもぐなので、好きなものを好きなだけ食べるご褒美ディナー！一緒にいかが？【神椿】",
+      "channelId": "UCO6mA1hC3Gv9jEoCTITjAQw",
+      "channelName": "琶舞 -ʙᴇᴍᴀ-",
+      "startAt": "2026-12-17T09:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=-jkH6WLA00I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-jkH6WLA00I/maxresdefault.jpg?v=6b20ff47",
+      "group": "sinsekai_record",
+      "groupIds": [
+        "sinsekai_record"
+      ],
+      "primaryGroupId": "sinsekai_record",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-17T09:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-15T08:50:13.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "Rgi1wUWhj6g",
       "videoId": "Rgi1wUWhj6g",
       "title": "【生誕祭💐】はっぴーばーすでー夕凪機!! #夕凪機生誕祭2026",
@@ -1607,6 +1661,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-16T02:52:51.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "cQ_eqxj-SeA",
+      "videoId": "cQ_eqxj-SeA",
+      "title": "#ぐいりめ vol.23",
+      "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
+      "channelName": "理芽 -RIM-",
+      "startAt": "2026-12-22T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=cQ_eqxj-SeA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cQ_eqxj-SeA/maxresdefault.jpg?v=6b228f62",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-22T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-16T13:17:20.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

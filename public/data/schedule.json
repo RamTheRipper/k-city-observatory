@@ -1,34 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:15:19.261Z",
+  "generatedAt": "2026-12-16T08:38:16.607Z",
   "items": [
     {
-      "id": "R-bbgkjjNy8",
-      "videoId": "R-bbgkjjNy8",
-      "title": "【べまもぐ】い、異世界合体…!?カギンダコヌーンダコ！カームーチョ!を食す休日。【神椿】",
-      "channelId": "UCO6mA1hC3Gv9jEoCTITjAQw",
-      "channelName": "琶舞 -ʙᴇᴍᴀ-",
-      "startAt": "2026-11-15T03:30:00.000Z",
-      "endAt": "2026-11-15T05:10:45.000Z",
-      "url": "https://www.youtube.com/watch?v=R-bbgkjjNy8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/R-bbgkjjNy8/maxresdefault.jpg",
-      "group": "sinsekai_record",
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
       "groupIds": [
-        "sinsekai_record"
+        "vwp"
       ],
-      "primaryGroupId": "sinsekai_record",
       "tags": [
         "main"
       ],
-      "category": "",
       "status": "ended",
-      "scheduledStartTime": "2026-11-15T03:30:00.000Z",
-      "actualStartTime": "2026-11-15T03:29:11.000Z",
-      "actualEndTime": "2026-11-15T05:10:45.000Z",
-      "publishedAt": "2026-11-15T05:17:46.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
     },
     {
       "id": "0LsCeIOl9ig",
@@ -1663,6 +1661,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-14T10:52:24.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "AO2R8WoXw9k",
+      "videoId": "AO2R8WoXw9k",
+      "title": "神椿TCG倶楽部 vol.11 ー クイズ大会&KGC2026直前お知らせ ー",
+      "channelId": "UCAOhUv73jM5iCpOhuJOQzxA",
+      "channelName": "KAMITSUBAKI STUDIO",
+      "startAt": "2026-12-18T10:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=AO2R8WoXw9k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AO2R8WoXw9k/maxresdefault.jpg?v=6b21fd06",
+      "group": "official",
+      "groupIds": [
+        "official"
+      ],
+      "primaryGroupId": "official",
+      "tags": [
+        "official"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-18T10:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-16T02:52:51.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

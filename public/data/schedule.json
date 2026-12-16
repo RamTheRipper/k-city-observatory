@@ -1,89 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T08:48:23.693Z",
+  "generatedAt": "2026-12-16T19:24:44.673Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
-    {
-      "id": "0LsCeIOl9ig",
-      "videoId": "0LsCeIOl9ig",
-      "title": "【春猿火7周年記念生配信】神椿縛り歌枠🎙️/お知らせあり⟡【#春猿火七周年 /神椿】（アーカイブ期間：2026年11/22(日)23:59まで）",
-      "channelId": "UCE7gtjLeZKNXLp5YURzYYeg",
-      "channelName": "春猿火 -HARUSARUHI-",
-      "startAt": "2026-11-15T11:00:00.000Z",
-      "endAt": "2026-11-15T13:20:38.000Z",
-      "url": "https://www.youtube.com/watch?v=0LsCeIOl9ig",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0LsCeIOl9ig/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "main"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-15T11:00:00.000Z",
-      "actualStartTime": "2026-11-15T10:55:06.000Z",
-      "actualEndTime": "2026-11-15T13:20:38.000Z",
-      "publishedAt": "2026-11-15T13:27:49.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "LE3nSBwNgAo",
-      "videoId": "LE3nSBwNgAo",
-      "title": "【歌ってみた】「君の神様になりたい。 RAP VERSION 2026」covered by 春猿火",
-      "channelId": "UCE7gtjLeZKNXLp5YURzYYeg",
-      "channelName": "春猿火 -HARUSARUHI-",
-      "startAt": "2026-11-15T14:00:00.000Z",
-      "endAt": "2026-11-15T14:06:18.000Z",
-      "url": "https://www.youtube.com/watch?v=LE3nSBwNgAo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/LE3nSBwNgAo/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "main"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-15T14:00:00.000Z",
-      "actualStartTime": "2026-11-15T14:00:06.000Z",
-      "actualEndTime": "2026-11-15T14:06:18.000Z",
-      "publishedAt": "2026-11-15T14:00:06.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
     {
       "id": "6ZtbmJEkm8E",
       "videoId": "6ZtbmJEkm8E",
@@ -1586,9 +1504,9 @@
       "channelId": "UCJxwvbBoawRJtVgPgvMg-Qg",
       "channelName": "空爽",
       "startAt": "2026-12-16T11:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-16T12:36:23.000Z",
       "url": "https://www.youtube.com/watch?v=Ll7crZ8kX1U",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Ll7crZ8kX1U/maxresdefault.jpg?v=6b20fc48",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Ll7crZ8kX1U/maxresdefault.jpg",
       "group": "kuusou",
       "groupIds": [
         "kuusou",
@@ -1600,11 +1518,11 @@
         "group"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-16T11:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-12-15T08:37:26.000Z",
+      "actualStartTime": "2026-12-16T11:01:58.000Z",
+      "actualEndTime": "2026-12-16T12:36:23.000Z",
+      "publishedAt": "2026-12-16T12:43:07.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

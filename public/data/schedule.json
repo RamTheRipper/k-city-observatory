@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:08:11.317Z",
+  "generatedAt": "2026-12-17T00:36:07.860Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -27,34 +27,6 @@
       "source": "manual",
       "startAtSource": "manual-scheduledStartTime",
       "isManual": true
-    },
-    {
-      "id": "6ZtbmJEkm8E",
-      "videoId": "6ZtbmJEkm8E",
-      "title": "【朝活】冬がこちらをみている❄️𓈒 𓂂𓏸 #みこもに",
-      "channelId": "UC1GH6W6CzBUCR_3oHegiBGw",
-      "channelName": "美古途 -MIKOTO- / 罪十罰 from 少女革命計画",
-      "startAt": "2026-11-15T22:00:00.000Z",
-      "endAt": "2026-11-16T00:07:30.000Z",
-      "url": "https://www.youtube.com/watch?v=6ZtbmJEkm8E",
-      "thumbnailUrl": "https://i.ytimg.com/vi/6ZtbmJEkm8E/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "tsumitobatsu",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-15T22:00:00.000Z",
-      "actualStartTime": "2026-11-15T21:56:42.000Z",
-      "actualEndTime": "2026-11-16T00:07:30.000Z",
-      "publishedAt": "2026-11-16T00:11:46.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
     },
     {
       "id": "R0fbyKV-zaI",
@@ -200,7 +172,7 @@
     {
       "id": "75LhiGCxHDw",
       "videoId": "75LhiGCxHDw",
-      "title": "【おにぎり屋さん】こんばんは🍙Soodaです🫧【Sooda / #そーだろぐ 】",
+      "title": "【おにぎり屋さんシュミレーター】こんばんは🍙Soodaです🫧【Sooda / #そーだろぐ 】",
       "channelId": "UCRYh9eOSnwcT6aftSf8hYUw",
       "channelName": "Sooda",
       "startAt": "2026-11-18T11:00:00.000Z",
@@ -1218,7 +1190,7 @@
     {
       "id": "E7b9PZa0EJI",
       "videoId": "E7b9PZa0EJI",
-      "title": "【おにぎり屋さん Part2】こんばんは🫧Soodaです🍙【Sooda / #そーだろぐ 】",
+      "title": "【おにぎり屋さんシュミレーター Part2】こんばんは🫧Soodaです🍙【Sooda / #そーだろぐ 】",
       "channelId": "UCRYh9eOSnwcT6aftSf8hYUw",
       "channelName": "Sooda",
       "startAt": "2026-12-08T11:00:00.000Z",
@@ -1549,6 +1521,62 @@
       "actualStartTime": "2026-12-16T11:01:58.000Z",
       "actualEndTime": "2026-12-16T12:36:23.000Z",
       "publishedAt": "2026-12-16T12:43:07.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "Yruq-2nBWaU",
+      "videoId": "Yruq-2nBWaU",
+      "title": "【 #理芽ニューロマ4 同時視聴会 】ホックホクのうちに早速振り返る👀🌱！！！",
+      "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
+      "channelName": "理芽 -RIM-",
+      "startAt": "2026-12-16T11:00:00.000Z",
+      "endAt": "2026-12-16T15:03:47.000Z",
+      "url": "https://www.youtube.com/watch?v=Yruq-2nBWaU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Yruq-2nBWaU/maxresdefault.jpg",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-16T11:00:00.000Z",
+      "actualStartTime": "2026-12-16T11:17:05.000Z",
+      "actualEndTime": "2026-12-16T15:03:47.000Z",
+      "publishedAt": "2026-12-16T15:12:40.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "0TaX6R1CIKc",
+      "videoId": "0TaX6R1CIKc",
+      "title": "春猿火 # 68「imperfect」【Official Music Video】",
+      "channelId": "UCE7gtjLeZKNXLp5YURzYYeg",
+      "channelName": "春猿火 -HARUSARUHI-",
+      "startAt": "2026-12-16T11:00:00.000Z",
+      "endAt": "2026-12-16T11:05:57.000Z",
+      "url": "https://www.youtube.com/watch?v=0TaX6R1CIKc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0TaX6R1CIKc/maxresdefault.jpg",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "main"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-16T11:00:00.000Z",
+      "actualStartTime": "2026-12-16T11:00:10.000Z",
+      "actualEndTime": "2026-12-16T11:05:57.000Z",
+      "publishedAt": "2026-12-16T11:00:10.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

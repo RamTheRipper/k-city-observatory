@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:15:33.543Z",
+  "generatedAt": "2026-12-19T05:18:50.934Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "AVouKpvfTEs",
       "videoId": "AVouKpvfTEs",
@@ -1189,34 +1215,6 @@
       "isManual": false
     },
     {
-      "id": "fisguPiWSAs",
-      "videoId": "fisguPiWSAs",
-      "title": "【冒頭無料配信】理芽 4th ONE-MAN LIVE「NEUROMANCE Ⅳ」",
-      "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
-      "channelName": "理芽 -RIM-",
-      "startAt": "2026-12-11T09:30:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=fisguPiWSAs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/fisguPiWSAs/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "main"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-11T09:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-11-18T03:34:54.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
       "id": "ruTs1NV_GC4",
       "videoId": "ruTs1NV_GC4",
       "title": "【冒頭無料配信】理芽 4th ONE-MAN LIVE「NEUROMANCE Ⅳ」",
@@ -1658,9 +1656,9 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "live",
       "scheduledStartTime": "2026-12-19T05:00:00.000Z",
-      "actualStartTime": null,
+      "actualStartTime": "2026-12-19T04:57:42.000Z",
       "actualEndTime": null,
       "publishedAt": "2026-12-18T15:12:43.000Z",
       "source": "youtube-details",
@@ -1692,6 +1690,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-15T14:08:12.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "7G5WvMFI56s",
+      "videoId": "7G5WvMFI56s",
+      "title": "【昼雑談】もうクリスマスよっ🎄🎅🦌🛷⛄【日曜お昼のひとやすみ】 #氷夏至生放送",
+      "channelId": "UCTZyqEU7dSXbc4b-NBolgMg",
+      "channelName": "氷夏至 -HINAGESHI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-20T04:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=7G5WvMFI56s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7G5WvMFI56s/maxresdefault.jpg?v=6b25eaab",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-20T04:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-19T02:23:37.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:07:03.190Z",
+  "generatedAt": "2026-12-23T09:47:23.837Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
     {
       "id": "9jzuQapYIVs",
       "videoId": "9jzuQapYIVs",
@@ -1531,9 +1505,9 @@
       "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
       "channelName": "幸祜 -幸福拡張部電脳科-",
       "startAt": "2026-12-20T12:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-20T14:15:37.000Z",
       "url": "https://www.youtube.com/watch?v=4OIuOx5CE3g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4OIuOx5CE3g/maxresdefault.jpg?v=6b275636",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4OIuOx5CE3g/maxresdefault.jpg",
       "group": "vwp",
       "groupIds": [
         "vwp"
@@ -1544,11 +1518,11 @@
         "membership"
       ],
       "category": "",
-      "status": "live",
+      "status": "ended",
       "scheduledStartTime": "2026-12-20T12:00:00.000Z",
       "actualStartTime": "2026-12-20T11:56:49.000Z",
-      "actualEndTime": null,
-      "publishedAt": "2026-12-20T04:14:44.000Z",
+      "actualEndTime": "2026-12-20T14:15:37.000Z",
+      "publishedAt": "2026-12-23T04:39:10.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1656,9 +1630,9 @@
         "main"
       ],
       "category": "shinseiki",
-      "status": "upcoming",
+      "status": "live",
       "scheduledStartTime": "2026-12-23T09:00:00.000Z",
-      "actualStartTime": null,
+      "actualStartTime": "2026-12-23T08:59:20.000Z",
       "actualEndTime": null,
       "publishedAt": "2026-12-22T19:41:13.000Z",
       "source": "youtube-details",

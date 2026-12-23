@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T20:33:14.888Z",
+  "generatedAt": "2026-12-23T23:02:38.925Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "a5wNVJBiZ5U",
       "videoId": "a5wNVJBiZ5U",
@@ -1635,6 +1661,62 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-19T08:06:20.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "CFtB2IhCIA4",
+      "videoId": "CFtB2IhCIA4",
+      "title": "【つみばらじお】#16",
+      "channelId": "UCTZyqEU7dSXbc4b-NBolgMg",
+      "channelName": "氷夏至 -HINAGESHI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-24T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=CFtB2IhCIA4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CFtB2IhCIA4/maxresdefault.jpg?v=6b2be62a",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-24T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-23T15:18:00.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "V2-9xmjW_8E",
+      "videoId": "V2-9xmjW_8E",
+      "title": "【雑談】クリスマスイヴ!!🎄美味しいものたべよ #夕凪機生放",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-24T13:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=V2-9xmjW_8E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/V2-9xmjW_8E/maxresdefault.jpg?v=6b2bf43a",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-24T13:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-23T16:17:59.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

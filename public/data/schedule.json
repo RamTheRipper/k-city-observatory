@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T23:00:11.804Z",
+  "generatedAt": "2026-12-24T23:14:03.085Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1499,7 +1499,7 @@
     {
       "id": "cQ_eqxj-SeA",
       "videoId": "cQ_eqxj-SeA",
-      "title": "#ぐいりめ vol.23",
+      "title": "【大忘年SP】Guiano &理芽の2026年振り返ってみたらいい年だったばい【#ぐいりめ vol.23】",
       "channelId": "UCfBkUgaJ6eqYA9_TX2cmq9A",
       "channelName": "理芽 -RIM-",
       "startAt": "2026-12-22T11:00:00.000Z",
@@ -1669,13 +1669,13 @@
     {
       "id": "32ZkGNfa7Ck",
       "videoId": "32ZkGNfa7Ck",
-      "title": "【‪「なら☆こい」🎋‬イヴに\"笹ドン\"されたいよ～古文読めない人～】　幸祜サブch配信「幸福拡張部電脳科 vol.77」※ネタバレ注意",
+      "title": "#1【‪「なら☆こい」🎋‬イヴに\"笹ドン\"されたいよ～古文読めない人～】　幸祜サブch配信「幸福拡張部電脳科 vol.77」※ネタバレ注意",
       "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
       "channelName": "幸祜 -幸福拡張部電脳科-",
       "startAt": "2026-12-24T11:30:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-24T14:07:31.000Z",
       "url": "https://www.youtube.com/watch?v=32ZkGNfa7Ck",
-      "thumbnailUrl": "https://i.ytimg.com/vi/32ZkGNfa7Ck/maxresdefault.jpg?v=6b2c7e14",
+      "thumbnailUrl": "https://i.ytimg.com/vi/32ZkGNfa7Ck/maxresdefault.jpg",
       "group": "vwp",
       "groupIds": [
         "vwp"
@@ -1688,9 +1688,9 @@
       "category": "",
       "status": "ended",
       "scheduledStartTime": "2026-12-24T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-12-24T02:06:10.000Z",
+      "actualStartTime": "2026-12-24T11:33:26.000Z",
+      "actualEndTime": "2026-12-24T14:07:31.000Z",
+      "publishedAt": "2026-12-24T14:14:13.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

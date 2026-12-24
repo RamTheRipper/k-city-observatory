@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:03:56.117Z",
+  "generatedAt": "2026-12-24T13:58:59.753Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "PfhmDNbHpYg",
       "videoId": "PfhmDNbHpYg",
@@ -1618,9 +1644,9 @@
       "channelId": "UCkJYa9mVS25eHOO9bM7YK3Q",
       "channelName": "花譜 -未確認少女観測部-",
       "startAt": "2026-12-24T09:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-24T12:01:53.000Z",
       "url": "https://www.youtube.com/watch?v=cEXMHCC18ps",
-      "thumbnailUrl": "https://i.ytimg.com/vi/cEXMHCC18ps/maxresdefault.jpg?v=6b263afe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cEXMHCC18ps/maxresdefault.jpg",
       "group": "vwp",
       "groupIds": [
         "vwp"
@@ -1631,11 +1657,11 @@
         "membership"
       ],
       "category": "",
-      "status": "live",
+      "status": "ended",
       "scheduledStartTime": "2026-12-24T09:00:00.000Z",
       "actualStartTime": "2026-12-24T08:59:02.000Z",
-      "actualEndTime": null,
-      "publishedAt": "2026-12-19T08:06:20.000Z",
+      "actualEndTime": "2026-12-24T12:01:53.000Z",
+      "publishedAt": "2026-12-24T12:09:45.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1647,9 +1673,9 @@
       "channelId": "UCTZyqEU7dSXbc4b-NBolgMg",
       "channelName": "氷夏至 -HINAGESHI- / 罪十罰 from 少女革命計画",
       "startAt": "2026-12-24T11:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-24T12:41:44.000Z",
       "url": "https://www.youtube.com/watch?v=CFtB2IhCIA4",
-      "thumbnailUrl": "https://i.ytimg.com/vi/CFtB2IhCIA4/maxresdefault.jpg?v=6b2be62a",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CFtB2IhCIA4/maxresdefault.jpg",
       "group": "girls_revolution_project",
       "groupIds": [
         "girls_revolution_project"
@@ -1659,11 +1685,11 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-24T11:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-12-23T15:18:00.000Z",
+      "actualStartTime": "2026-12-24T10:54:42.000Z",
+      "actualEndTime": "2026-12-24T12:41:44.000Z",
+      "publishedAt": "2026-12-24T13:52:41.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1688,7 +1714,7 @@
         "membership"
       ],
       "category": "",
-      "status": "upcoming",
+      "status": "ended",
       "scheduledStartTime": "2026-12-24T11:30:00.000Z",
       "actualStartTime": null,
       "actualEndTime": null,
@@ -1700,7 +1726,7 @@
     {
       "id": "V2-9xmjW_8E",
       "videoId": "V2-9xmjW_8E",
-      "title": "【雑談】クリスマスイヴ!!🎄美味しいものたべよ #夕凪機生放",
+      "title": "【雑談】クリスマスイヴ!!🎄美味しいものたべよ #夕凪機生放送",
       "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
       "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
       "startAt": "2026-12-24T13:00:00.000Z",
@@ -1716,9 +1742,9 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "upcoming",
+      "status": "live",
       "scheduledStartTime": "2026-12-24T13:00:00.000Z",
-      "actualStartTime": null,
+      "actualStartTime": "2026-12-24T13:27:52.000Z",
       "actualEndTime": null,
       "publishedAt": "2026-12-23T16:17:59.000Z",
       "source": "youtube-details",
@@ -1751,35 +1777,6 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-22T10:38:53.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "5nu9FoloUF0",
-      "videoId": "5nu9FoloUF0",
-      "title": "FREE CHAT",
-      "channelId": "UCkJYa9mVS25eHOO9bM7YK3Q",
-      "channelName": "花譜 -未確認少女観測部-",
-      "startAt": "2026-12-30T15:00:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=5nu9FoloUF0",
-      "thumbnailUrl": "https://i.ytimg.com/vi/5nu9FoloUF0/maxresdefault.jpg?v=6921940d",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "upcoming",
-      "scheduledStartTime": "2026-12-30T15:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2022-05-11T12:08:16.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -2120,6 +2117,35 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-10T05:05:52.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "5nu9FoloUF0",
+      "videoId": "5nu9FoloUF0",
+      "title": "FREE CHAT",
+      "channelId": "UCkJYa9mVS25eHOO9bM7YK3Q",
+      "channelName": "花譜 -未確認少女観測部-",
+      "startAt": "2027-12-30T15:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=5nu9FoloUF0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5nu9FoloUF0/maxresdefault.jpg?v=6921940d",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2027-12-30T15:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2022-05-11T12:08:16.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

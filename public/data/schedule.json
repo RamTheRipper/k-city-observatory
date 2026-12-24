@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:18:56.939Z",
+  "generatedAt": "2026-12-24T06:13:24.931Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "a5wNVJBiZ5U",
       "videoId": "a5wNVJBiZ5U",
@@ -1692,6 +1718,35 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2026-12-23T15:18:00.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "32ZkGNfa7Ck",
+      "videoId": "32ZkGNfa7Ck",
+      "title": "【‪「なら☆こい」🎋‬イヴに\"笹ドン\"されたいよ～古文読めない人～】　幸祜サブch配信「幸福拡張部電脳科 vol.77」※ネタバレ注意",
+      "channelId": "UCyCbd63S29BuFOkJC2-aR4g",
+      "channelName": "幸祜 -幸福拡張部電脳科-",
+      "startAt": "2026-12-24T11:30:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=32ZkGNfa7Ck",
+      "thumbnailUrl": "https://i.ytimg.com/vi/32ZkGNfa7Ck/maxresdefault.jpg?v=6b2c7e14",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-24T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-24T02:06:10.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

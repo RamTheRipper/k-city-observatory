@@ -1,61 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:58:59.753Z",
+  "generatedAt": "2026-12-24T20:32:00.311Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
-    {
-      "id": "PfhmDNbHpYg",
-      "videoId": "PfhmDNbHpYg",
-      "title": "【Cairn】🗻登る🗻 #夕凪機生放送",
-      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
-      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
-      "startAt": "2026-11-23T11:00:00.000Z",
-      "endAt": "2026-11-23T14:02:28.000Z",
-      "url": "https://www.youtube.com/watch?v=PfhmDNbHpYg",
-      "thumbnailUrl": "https://i.ytimg.com/vi/PfhmDNbHpYg/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "tsumitobatsu",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-23T11:00:00.000Z",
-      "actualStartTime": "2026-11-23T10:57:09.000Z",
-      "actualEndTime": "2026-11-23T14:02:28.000Z",
-      "publishedAt": "2026-11-23T19:13:40.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
     {
       "id": "QV-DbEKvZO4",
       "videoId": "QV-DbEKvZO4",
@@ -1730,9 +1676,9 @@
       "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
       "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
       "startAt": "2026-12-24T13:00:00.000Z",
-      "endAt": null,
+      "endAt": "2026-12-24T15:29:17.000Z",
       "url": "https://www.youtube.com/watch?v=V2-9xmjW_8E",
-      "thumbnailUrl": "https://i.ytimg.com/vi/V2-9xmjW_8E/maxresdefault.jpg?v=6b2bf43a",
+      "thumbnailUrl": "https://i.ytimg.com/vi/V2-9xmjW_8E/maxresdefault.jpg",
       "group": "girls_revolution_project",
       "groupIds": [
         "girls_revolution_project"
@@ -1742,11 +1688,11 @@
         "main"
       ],
       "category": "tsumitobatsu",
-      "status": "live",
+      "status": "ended",
       "scheduledStartTime": "2026-12-24T13:00:00.000Z",
       "actualStartTime": "2026-12-24T13:27:52.000Z",
-      "actualEndTime": null,
-      "publishedAt": "2026-12-23T16:17:59.000Z",
+      "actualEndTime": "2026-12-24T15:29:17.000Z",
+      "publishedAt": "2026-12-24T19:02:21.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

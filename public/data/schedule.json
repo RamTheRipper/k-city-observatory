@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T01:01:55.341Z",
+  "generatedAt": "2026-12-26T05:59:45.953Z",
   "items": [
+    {
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "tags": [
+        "main"
+      ],
+      "status": "ended",
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
+    },
     {
       "id": "K-nUzqdYyvg",
       "videoId": "K-nUzqdYyvg",
@@ -26,35 +52,6 @@
       "actualStartTime": "2026-11-25T10:58:31.000Z",
       "actualEndTime": "2026-11-25T12:38:12.000Z",
       "publishedAt": "2026-11-25T13:25:01.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "KNzPCWRI7vo",
-      "videoId": "KNzPCWRI7vo",
-      "title": "【 #理芽ニューロマ3 同時視聴会 】初現地ワンマンを振り返る！４thワンマンももうすぐそこまで来ている👀‼️ 理芽sub ch.「STRANGE GIRL CLUB」 #ストガル",
-      "channelId": "UCZYl1o6ftRLKZP6U4KjQl3g",
-      "channelName": "理芽 -STRANGE GIRL CLUB-",
-      "startAt": "2026-11-25T12:00:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=KNzPCWRI7vo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/KNzPCWRI7vo/maxresdefault.jpg?v=6b065ef5",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-25T12:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-11-25T04:07:15.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

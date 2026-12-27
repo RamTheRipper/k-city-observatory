@@ -1,62 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:26:40.425Z",
+  "generatedAt": "2026-12-27T19:35:09.346Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
-    {
-      "id": "1kkQu-ViG8M",
-      "videoId": "1kkQu-ViG8M",
-      "title": "【 #理芽ニューロマ3 同時視聴会 】初現地ワンマンを振り返る！４thワンマンももうすぐそこまで来ている👀‼️ 理芽sub ch.「STRANGE GIRL CLUB」 #ストガル",
-      "channelId": "UCZYl1o6ftRLKZP6U4KjQl3g",
-      "channelName": "理芽 -STRANGE GIRL CLUB-",
-      "startAt": "2026-11-26T12:00:00.000Z",
-      "endAt": "2026-11-26T14:51:25.000Z",
-      "url": "https://www.youtube.com/watch?v=1kkQu-ViG8M",
-      "thumbnailUrl": "https://i.ytimg.com/vi/1kkQu-ViG8M/maxresdefault.jpg",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-26T12:00:00.000Z",
-      "actualStartTime": "2026-11-26T11:58:07.000Z",
-      "actualEndTime": "2026-11-26T14:51:25.000Z",
-      "publishedAt": "2026-11-26T15:43:17.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
     {
       "id": "DHrPSBySR6M",
       "videoId": "DHrPSBySR6M",

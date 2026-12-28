@@ -1,62 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:08:21.533Z",
+  "generatedAt": "2026-12-28T22:33:21.249Z",
   "items": [
     {
-      "id": "OSuw28JeOeo",
-      "videoId": "OSuw28JeOeo",
-      "title": "【神映画3選】明透が選ぶ、最高の映画 2026😎🎥【明透/神椿】",
-      "channelId": "UCBLGjbYv6-xxju1i44RjnnA",
-      "channelName": "明透 -ᴀsᴜ-",
-      "startAt": "2026-11-27T11:00:00.000Z",
-      "endAt": "2026-11-27T11:46:45.000Z",
-      "url": "https://www.youtube.com/watch?v=OSuw28JeOeo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/OSuw28JeOeo/maxresdefault.jpg",
-      "group": "sinsekai_record",
+      "id": "c6KeOF5lR-g",
+      "videoId": "c6KeOF5lR-g",
+      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
+      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
+      "channelName": "幸祜 -KOKO-",
+      "group": "vwp",
       "groupIds": [
-        "sinsekai_record"
+        "vwp"
       ],
-      "primaryGroupId": "sinsekai_record",
       "tags": [
         "main"
       ],
-      "category": "",
       "status": "ended",
-      "scheduledStartTime": "2026-11-27T11:00:00.000Z",
-      "actualStartTime": "2026-11-27T10:59:06.000Z",
-      "actualEndTime": "2026-11-27T11:46:45.000Z",
-      "publishedAt": "2026-11-27T11:55:44.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "xvOBGvD0MKg",
-      "videoId": "xvOBGvD0MKg",
-      "title": "【寝落ちRADIO #3】眠たくなるまでおしゃべり🌕️.⋆̩꒰ঌアメリカでの生活あるある໒꒱⋆̩ #佳鏡院生放送",
-      "channelId": "UC0w13AZfaxfatdHdF-bhN3Q",
-      "channelName": "佳鏡院 -KAKYOIN- / 心世紀 from 少女革命計画",
-      "startAt": "2026-11-27T13:00:00.000Z",
-      "endAt": "2026-11-27T14:46:45.000Z",
-      "url": "https://www.youtube.com/watch?v=xvOBGvD0MKg",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xvOBGvD0MKg/maxresdefault.jpg",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "shinseiki",
-      "status": "ended",
-      "scheduledStartTime": "2026-11-27T13:00:00.000Z",
-      "actualStartTime": "2026-11-27T12:57:22.000Z",
-      "actualEndTime": "2026-11-27T14:46:45.000Z",
-      "publishedAt": "2026-11-27T15:29:02.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
+      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
+      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
+      "primaryGroupId": "vwp",
+      "startAt": "2026-06-23T11:30:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": null,
+      "source": "manual",
+      "startAtSource": "manual-scheduledStartTime",
+      "isManual": true
     },
     {
       "id": "FBOWIox3oIc",
@@ -1637,6 +1607,34 @@
       "actualStartTime": "2026-12-27T21:58:55.000Z",
       "actualEndTime": "2026-12-28T00:01:57.000Z",
       "publishedAt": "2026-12-28T00:14:04.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "Fy96VDS9bq0",
+      "videoId": "Fy96VDS9bq0",
+      "title": "【Dumpster Gang】暴走べいびーず #硝子宮生放送",
+      "channelId": "UCzArdRlyB498Ksl8BIiD6ZA",
+      "channelName": "硝子宮 -GARASUMIYA- / 心世紀 from 少女革命計画",
+      "startAt": "2026-12-29T11:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=Fy96VDS9bq0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Fy96VDS9bq0/maxresdefault.jpg?v=6b320cd8",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "shinseiki",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-29T11:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-28T07:16:36.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

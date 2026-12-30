@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:55:34.207Z",
+  "generatedAt": "2026-12-30T06:37:22.618Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1721,6 +1721,34 @@
       "actualStartTime": null,
       "actualEndTime": null,
       "publishedAt": "2022-05-10T04:04:57.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "DA63gwQko30",
+      "videoId": "DA63gwQko30",
+      "title": "【年越し雑談】2027年がくるよ！ #夕凪機生放送",
+      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
+      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
+      "startAt": "2026-12-31T12:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=DA63gwQko30",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DA63gwQko30/maxresdefault.jpg?v=6b33f1e5",
+      "group": "girls_revolution_project",
+      "groupIds": [
+        "girls_revolution_project"
+      ],
+      "primaryGroupId": "girls_revolution_project",
+      "tags": [
+        "main"
+      ],
+      "category": "tsumitobatsu",
+      "status": "upcoming",
+      "scheduledStartTime": "2026-12-31T12:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2026-12-29T17:46:10.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

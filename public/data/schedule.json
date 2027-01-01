@@ -1,33 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:01:18.762Z",
+  "generatedAt": "2027-01-01T10:54:09.277Z",
   "items": [
-    {
-      "id": "c6KeOF5lR-g",
-      "videoId": "c6KeOF5lR-g",
-      "title": "初メンツで命を預けるぜ...!!【LINK Penguins🐧】with 犬山たまき, Ajaka",
-      "channelId": "UC7Gow-kNHq21oejSIDg9PAg",
-      "channelName": "幸祜 -KOKO-",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "tags": [
-        "main"
-      ],
-      "status": "ended",
-      "scheduledStartTime": "2026-06-23T11:30:00.000Z",
-      "url": "https://www.youtube.com/watch?v=c6KeOF5lR-g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/c6KeOF5lR-g/hqdefault.jpg",
-      "primaryGroupId": "vwp",
-      "startAt": "2026-06-23T11:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": null,
-      "source": "manual",
-      "startAtSource": "manual-scheduledStartTime",
-      "isManual": true
-    },
     {
       "id": "1DeuDNEBv3U",
       "videoId": "1DeuDNEBv3U",
@@ -53,34 +27,6 @@
       "actualStartTime": "2026-12-01T10:55:08.000Z",
       "actualEndTime": "2026-12-01T12:08:18.000Z",
       "publishedAt": "2026-12-01T12:12:46.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "1Kq4QW0mJ1g",
-      "videoId": "1Kq4QW0mJ1g",
-      "title": "【Content Warning】我、記者なり with 燈明寺かぐらちゃん #夕凪機生放送",
-      "channelId": "UC9tOWVNzMaXDD5SxKP1zAug",
-      "channelName": "夕凪機 -YUNAGI- / 罪十罰 from 少女革命計画",
-      "startAt": "2026-12-02T12:30:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=1Kq4QW0mJ1g",
-      "thumbnailUrl": "https://i.ytimg.com/vi/1Kq4QW0mJ1g/maxresdefault.jpg?v=6b0e777f",
-      "group": "girls_revolution_project",
-      "groupIds": [
-        "girls_revolution_project"
-      ],
-      "primaryGroupId": "girls_revolution_project",
-      "tags": [
-        "main"
-      ],
-      "category": "tsumitobatsu",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-02T12:30:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2026-12-01T07:30:04.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
@@ -1579,35 +1525,6 @@
       "actualStartTime": "2026-12-30T11:29:41.000Z",
       "actualEndTime": "2026-12-30T14:24:09.000Z",
       "publishedAt": "2026-12-30T14:32:30.000Z",
-      "source": "youtube-details",
-      "startAtSource": "scheduledStartTime",
-      "isManual": false
-    },
-    {
-      "id": "djSTx-VbLPU",
-      "videoId": "djSTx-VbLPU",
-      "title": "FREE CHAT",
-      "channelId": "UCZYl1o6ftRLKZP6U4KjQl3g",
-      "channelName": "理芽 -STRANGE GIRL CLUB-",
-      "startAt": "2026-12-30T15:00:00.000Z",
-      "endAt": null,
-      "url": "https://www.youtube.com/watch?v=djSTx-VbLPU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/djSTx-VbLPU/maxresdefault.jpg?v=68d62933",
-      "group": "vwp",
-      "groupIds": [
-        "vwp"
-      ],
-      "primaryGroupId": "vwp",
-      "tags": [
-        "sub",
-        "membership"
-      ],
-      "category": "",
-      "status": "ended",
-      "scheduledStartTime": "2026-12-30T15:00:00.000Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "publishedAt": "2022-05-10T04:04:57.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false

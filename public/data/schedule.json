@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T00:05:31.866Z",
+  "generatedAt": "2027-01-02T06:31:24.379Z",
   "items": [
     {
       "id": "c6KeOF5lR-g",
@@ -1527,6 +1527,35 @@
       "isManual": false
     },
     {
+      "id": "djSTx-VbLPU",
+      "videoId": "djSTx-VbLPU",
+      "title": "FREE CHAT",
+      "channelId": "UCZYl1o6ftRLKZP6U4KjQl3g",
+      "channelName": "理芽 -STRANGE GIRL CLUB-",
+      "startAt": "2026-12-30T15:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=djSTx-VbLPU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/djSTx-VbLPU/maxresdefault.jpg?v=68d62933",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "ended",
+      "scheduledStartTime": "2026-12-30T15:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2022-05-10T04:04:57.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
       "id": "DA63gwQko30",
       "videoId": "DA63gwQko30",
       "title": "【年越し雑談】2027年がくるよ！ #夕凪機生放送",
@@ -1607,6 +1636,35 @@
       "actualStartTime": "2027-01-01T11:59:58.000Z",
       "actualEndTime": "2027-01-01T14:16:11.000Z",
       "publishedAt": "2027-01-01T14:22:52.000Z",
+      "source": "youtube-details",
+      "startAtSource": "scheduledStartTime",
+      "isManual": false
+    },
+    {
+      "id": "6nC5MRJ-LZs",
+      "videoId": "6nC5MRJ-LZs",
+      "title": "【ゲーム実況「妹に運転を教える」】免許取り立てですが教えられます。｜春猿火生配信",
+      "channelId": "UC5BzXtjnKt1fjEDjEJwx5JA",
+      "channelName": "春猿火 - Sub Channel - 台風倶楽部 -",
+      "startAt": "2027-01-02T10:00:00.000Z",
+      "endAt": null,
+      "url": "https://www.youtube.com/watch?v=6nC5MRJ-LZs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6nC5MRJ-LZs/maxresdefault.jpg?v=6b37cc17",
+      "group": "vwp",
+      "groupIds": [
+        "vwp"
+      ],
+      "primaryGroupId": "vwp",
+      "tags": [
+        "sub",
+        "membership"
+      ],
+      "category": "",
+      "status": "upcoming",
+      "scheduledStartTime": "2027-01-02T10:00:00.000Z",
+      "actualStartTime": null,
+      "actualEndTime": null,
+      "publishedAt": "2027-01-01T13:02:29.000Z",
       "source": "youtube-details",
       "startAtSource": "scheduledStartTime",
       "isManual": false
